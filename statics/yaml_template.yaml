@@ -1,0 +1,8 @@
+member: 00
+sheet: 10
+dataset: dataset_exemplo
+path: '/data/dataset_exemplo/modelo_exemplo/'
+vars:
+  - 'var_1'
+  - 'var_2'
+  - 'var_3'
